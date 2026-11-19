@@ -1,0 +1,33 @@
+{
+  "name": "ravinaro",
+  "description": "BlogTend, ProveRank, Hailyo and Ravinaro WhatsApp Agent connectors for Claude Code.",
+  "owner": {
+    "name": "Ravinaro"
+  },
+  "plugins": [
+    {
+      "name": "blogtend",
+      "source": "./plugins/blogtend",
+      "description": "AI SEO blog writer that researches, writes and publishes articles to your WordPress, Shopify, Wix, Webflow or custom site — one post, in bulk, or on an auto-blogging schedule.",
+      "category": "Marketing"
+    },
+    {
+      "name": "proverank",
+      "source": "./plugins/proverank",
+      "description": "SEO audit tool and rank tracker that also measures AI search visibility (GEO) in ChatGPT, Claude, Perplexity and Google AI Overviews — and tells you exactly what to fix next.",
+      "category": "Marketing"
+    },
+    {
+      "name": "hailyo",
+      "source": "./plugins/hailyo",
+      "description": "B2B lead generation and cold email from your own mailboxes: find leads that fit your offer, write personalized sequences, review replies, and see who engages with your competitors.",
+      "category": "Sales"
+    },
+    {
+      "name": "ravinaro-whatsapp-agent",
+      "source": "./plugins/ravinaro-whatsapp-agent",
+      "description": "Set up and run an AI customer service agent on WhatsApp Business by chat: answers customers from your own facts, takes bookings and orders, and hands off to a person when needed.",
+      "category": "Customer Support"
+    }
+  ]
+}

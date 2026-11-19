@@ -1,0 +1,24 @@
+{
+  "name": "blogtend",
+  "displayName": "BlogTend",
+  "version": "1.0.0",
+  "description": "AI SEO blog writer that researches, writes and publishes articles to your WordPress, Shopify, Wix, Webflow or custom site — one post, in bulk, or on an auto-blogging schedule.",
+  "author": {
+    "name": "Ravinaro",
+    "email": "info@blogtend.com",
+    "url": "https://www.blogtend.com"
+  },
+  "homepage": "https://www.blogtend.com",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "content & writing",
+    "productivity"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://www.blogtend.com/help/connect-ai",
+  "supportUrl": "https://www.blogtend.com/contact",
+  "privacyPolicyUrl": "https://www.blogtend.com/privacy",
+  "termsOfServiceUrl": "https://www.blogtend.com/terms",
+  "repository": "https://github.com/klilh/ravinaro-ai-plugins"
+}

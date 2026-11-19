@@ -1,0 +1,24 @@
+{
+  "name": "proverank",
+  "displayName": "ProveRank",
+  "version": "1.0.0",
+  "description": "SEO audit tool and rank tracker that also measures AI search visibility (GEO) in ChatGPT, Claude, Perplexity and Google AI Overviews — and tells you exactly what to fix next.",
+  "author": {
+    "name": "Ravinaro",
+    "email": "info@proverank.com",
+    "url": "https://www.proverank.com"
+  },
+  "homepage": "https://www.proverank.com",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "analytics",
+    "developer tools"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://www.proverank.com/connect-ai",
+  "supportUrl": "https://www.proverank.com/contact",
+  "privacyPolicyUrl": "https://www.proverank.com/privacy",
+  "termsOfServiceUrl": "https://www.proverank.com/terms",
+  "repository": "https://github.com/klilh/ravinaro-ai-plugins"
+}

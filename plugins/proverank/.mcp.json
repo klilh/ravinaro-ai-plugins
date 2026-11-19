@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "proverank": {
+      "type": "http",
+      "url": "https://www.proverank.com/api/mcp"
+    }
+  }
+}

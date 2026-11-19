@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ravinaro-whatsapp-agent": {
+      "type": "http",
+      "url": "https://www.ravinaro.com/api/mcp"
+    }
+  }
+}

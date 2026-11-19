@@ -1,0 +1,24 @@
+{
+  "name": "hailyo",
+  "displayName": "Hailyo",
+  "version": "1.0.0",
+  "description": "B2B lead generation and cold email from your own mailboxes: find leads that fit your offer, write personalized sequences, review replies, and see who engages with your competitors.",
+  "author": {
+    "name": "Ravinaro",
+    "email": "hello@hailyo.com",
+    "url": "https://www.hailyo.com"
+  },
+  "homepage": "https://www.hailyo.com",
+  "license": "MIT",
+  "keywords": [
+    "sales",
+    "marketing",
+    "productivity"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://www.hailyo.com/connect-ai/",
+  "supportUrl": "https://www.hailyo.com/contact/",
+  "privacyPolicyUrl": "https://www.hailyo.com/privacy/",
+  "termsOfServiceUrl": "https://www.hailyo.com/terms/",
+  "repository": "https://github.com/klilh/ravinaro-ai-plugins"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hailyo": {
+      "type": "http",
+      "url": "https://app.hailyo.com/api/mcp"
+    }
+  }
+}
