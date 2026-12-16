@@ -16,7 +16,9 @@ What you can do from chat:
 - Pull Google Search Console clicks, impressions and queries
 - Create a shareable report for a client or your team
 
-Audits, AI checks, keyword research and briefs use your monthly allowance; the assistant says so and asks first. You connect Search Console in the ProveRank dashboard. AI visibility checks and AI drafts send project data, such as your tracked prompts, brand and website details, to the third-party AI providers named in the privacy policy.
+Audits, AI checks, keyword research and briefs use your monthly allowance; the assistant says so and asks first. You connect Search Console in the ProveRank dashboard.
+
+Other AI models write part of what ProveRank returns. AI visibility checks record the answers of models run by OpenAI, Perplexity, Google, Anthropic, xAI and DeepSeek. Summaries, content briefs, AI fixes and drafts are written by a model run by Anthropic, OpenAI, Google, Perplexity or xAI. Which ones are enabled depends on your plan and our configuration. They receive project data, such as your tracked prompts, brand and website details.
 
 ## What this plugin contains
 
@@ -45,7 +47,7 @@ Audits, AI checks, keyword research and briefs use your monthly allowance; the a
 
 - The plugin connects only to the ProveRank server. It contains no local code and reads no files on your computer.
 - Claude uses ProveRank with the account you sign in with, and with the permissions you gave it.
-- AI visibility checks and AI drafts send project data (for example your tracked prompts, brand name and website details) to third-party AI providers. The privacy policy names them.
+- The AI providers listed above, and what each one receives, are also in the privacy policy and on the subprocessors page: https://www.proverank.com/subprocessors
 - Privacy policy: https://www.proverank.com/privacy
 - Terms of service: https://www.proverank.com/terms
 
