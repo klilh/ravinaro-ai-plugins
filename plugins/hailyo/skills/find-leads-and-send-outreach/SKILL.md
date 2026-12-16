@@ -15,7 +15,7 @@ For a fuller guide on any topic, call `setup_status` with `guide: "list"` and th
 - Lawful basis: the user's business decides who to contact and why that is lawful. It accepts the sending rules before anything is sent. For EU and UK contacts it records its legitimate interest in its own words (`eu_uk_note`); never write that reason for them.
 - Opt-out: every cold email says how to opt out, by a reply saying no or an unsubscribe link. An opt-out stops all further emails from that business. When someone asks to be left alone, add them with `add_to_block_list` and never argue. Someone who unsubscribed can never be taken off the list.
 - Removal: anyone can have their data erased, and every Hailyo sender blocked, at hailyo.com/remove-my-data.
-- Ads & social reads only what people did in public around profiles and topics the user chose. Those people are not notified. Do not use it to follow a private individual, and do not try to work out who a masked person is.
+- Ads & social reads only what people did in public around profiles and topics the user chose. They are told by Hailyo's public privacy policy and its Remove my data page, which say what is read and how to be taken out; they get no individual message. Do not use it to follow a private individual, and do not try to work out who a masked person is.
 
 ## Order of work
 

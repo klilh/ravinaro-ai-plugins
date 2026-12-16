@@ -50,7 +50,7 @@ Multiple workspaces (separate businesses) are supported and kept apart. Connecti
 - **Lawful basis.** Your business decides who to contact and on what lawful basis, and Hailyo processes the data for you. You accept the sending rules before anything is sent. For EU and UK contacts you record your legitimate interest in your own words.
 - **Opt-out.** Every cold email says how to opt out, by a reply saying no or an unsubscribe link. An opt-out stops all further emails from your business to that person, and someone who unsubscribed cannot be taken off the block list.
 - **Removal.** Anyone can have their data erased and every Hailyo sender blocked on the Remove my data page: https://www.hailyo.com/remove-my-data/
-- **Ads & social.** Hailyo reads only what people did in public around the profiles and topics you chose: reviews, comments, reactions and follows. It does not notify those people. It reads no private account and no device or live location. What it finds is deleted on a fixed schedule, described in the privacy policy. It is not for following private individuals.
+- **Ads & social.** Hailyo reads only what people did in public around the profiles and topics you chose: reviews, comments, reactions and follows. People are told by Hailyo's public privacy policy and its Remove my data page, which say what is read, who can see it and how to be taken out. Hailyo does not send them an individual message; if you email someone, your email names you and says how to opt out. It reads no private account and no device or live location. What it finds is deleted on a fixed schedule, described in the privacy policy. It is not for following private individuals.
 
 ## Permissions and data
 
