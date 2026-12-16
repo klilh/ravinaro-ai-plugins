@@ -1,7 +1,7 @@
 {
   "name": "proverank",
   "displayName": "ProveRank",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "SEO audit tool and rank tracker that also measures AI search visibility (GEO) in ChatGPT, Claude, Perplexity and Google AI Overviews — and tells you exactly what to fix next.",
   "author": {
     "name": "Ravinaro",

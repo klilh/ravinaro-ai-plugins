@@ -1,8 +1,8 @@
 {
   "name": "hailyo",
   "displayName": "Hailyo",
-  "version": "1.0.0",
-  "description": "B2B lead generation and cold email from your own mailboxes: find leads that fit your offer, write personalized sequences, review replies, and see who engages with your competitors.",
+  "version": "1.0.1",
+  "description": "B2B lead generation and cold email from your own mailboxes: find leads that fit your offer from public and licensed sources, write sequences with an opt-out in every email, review replies, and see who publicly engages with your competitors.",
   "author": {
     "name": "Ravinaro",
     "email": "hello@hailyo.com",

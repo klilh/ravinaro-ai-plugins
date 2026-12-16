@@ -6,7 +6,7 @@ BlogTend is an AI SEO blog writer for your own website. Tell it what your busine
 
 Use it for a single article, a bulk batch of up to 50 posts, or hands-off auto blogging on a schedule you choose. Every article is written from your site's own description and sources, with headings, internal links, meta title and description, images and FAQ sections ready for Google and AI answers.
 
-Nothing goes live without your say-so. BlogTend shows you the cost and a preview first, and only publishes, starts an automation or spends credits after you confirm in the chat.
+Before it spends credits, publishes, or starts an automation, BlogTend shows you what will happen and waits for your yes in the chat. An automation you turn on then keeps writing on its schedule until you pause it.
 
 What you can do from chat:
 - Find blog topics and keywords your site can realistically rank for
@@ -17,25 +17,14 @@ What you can do from chat:
 - Set up, pause or change auto-blogging schedules per site
 - Refresh posts that are losing rankings
 - Submit new posts to Google for indexing
-- Check credits, deliveries and what is coming up next
+- Check how many articles are left this month, deliveries and what is coming up next
 
-Works with multiple sites on one account; say which site you mean and BlogTend keeps them separate. Connecting a site, billing and API keys stay in the BlogTend dashboard, which the assistant links you to.
-
-## Install
-
-Add the marketplace once, then install the plugin:
-
-```bash
-claude plugin marketplace add ravinaro
-claude plugin install blogtend@ravinaro
-```
-
-(Use the repository location or path you host `ravinaro` from in place of `ravinaro` when adding it.) The first time Claude uses the connector, a browser window opens so you can sign in to BlogTend with OAuth. No API key or password is stored in this plugin.
+Works with multiple sites on one account; say which site you mean and BlogTend keeps them separate. You connect your site in the BlogTend dashboard; the assistant gives you the link.
 
 ## What this plugin contains
 
-- A remote MCP server connection to `https://www.blogtend.com/api/mcp` (Streamable HTTP, OAuth 2.1 with dynamic client registration).
-- One skill, `write-and-publish-seo-articles`, that teaches Claude the correct order of steps for BlogTend.
+- A connection to the hosted BlogTend server. You sign in to BlogTend in your browser the first time Claude uses it, and choose what Claude may do.
+- One skill, write-and-publish-seo-articles, that teaches Claude the correct order of steps for BlogTend.
 
 ## Example prompts
 
@@ -55,8 +44,9 @@ claude plugin install blogtend@ravinaro
 
 ## Permissions and data
 
-- The plugin only connects to `https://www.blogtend.com/api/mcp`. It runs no local code, hooks or scripts and reads no files or environment variables on your machine.
-- Claude calls BlogTend tools on your behalf with the account you sign in with. Anything that spends credits, sends messages, publishes content or deletes data asks for your confirmation first.
+- The plugin connects only to the BlogTend server. It contains no local code and reads no files on your computer.
+- Claude uses BlogTend with the account you sign in with, and with the permissions you gave it.
+- BlogTend uses the description of your site, the topics you choose and, if you connected it, your Search Console data to write articles. Article text is written with third-party AI models, described in the privacy policy.
 - Privacy policy: https://www.blogtend.com/privacy
 - Terms of service: https://www.blogtend.com/terms
 

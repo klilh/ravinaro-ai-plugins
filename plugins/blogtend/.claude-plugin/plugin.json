@@ -1,7 +1,7 @@
 {
   "name": "blogtend",
   "displayName": "BlogTend",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "AI SEO blog writer that researches, writes and publishes articles to your WordPress, Shopify, Wix, Webflow or custom site — one post, in bulk, or on an auto-blogging schedule.",
   "author": {
     "name": "Ravinaro",

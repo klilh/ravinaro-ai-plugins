@@ -4,9 +4,9 @@ B2B lead generation and cold email from your own mailboxes: find leads that fit 
 
 Hailyo is a B2B lead generation and cold email tool that runs from your own mailboxes. Describe your business and offer once; Hailyo finds leads that actually fit, writes personalized outreach in your voice, and helps you handle the replies.
 
-It also has an Ads & social side: it watches your competitors and shows the people who engage with their ads and posts, so you can reach a warm audience or send it to Meta as a custom audience.
+It also has an Ads & social side: you choose public business or professional profiles and topics, and it shows the people who publicly reviewed, commented on or followed them. Until you approve someone, you see no name, company or contact details.
 
-You stay in control. Finding leads shows the credit cost first. Sequences start as drafts with a real preview email, and each email waits for your approval in Review unless you deliberately turn on Autopilot. Nothing is sent, spent or removed without your clear yes in the chat.
+Finding leads shows the credit cost first. Sequences start as drafts with a real preview email, and each email waits for your approval in Review. If you turn on Autopilot, or set a step to send without approval, emails then go out on their own until you pause it; the assistant reads you that warning before you say yes.
 
 What you can do from chat:
 - Find and save B2B leads by role, industry, location and company size
@@ -15,27 +15,16 @@ What you can do from chat:
 - Start, pause and monitor sequences and Autopilot
 - Read replies, draft answers and send the ones you approve
 - Check stats, sent emails and mailbox health (warm-up, pauses, domain status)
-- Add competitors and review the people engaging with them
+- Choose competitors and review the people who publicly engage with them
 - Approve or skip people and build targeting packs
 - Keep a block list so some companies are never contacted
 
 Multiple workspaces (separate businesses) are supported and kept apart. Connecting mailboxes and calendars, and sending rules, stay in the Hailyo dashboard.
 
-## Install
-
-Add the marketplace once, then install the plugin:
-
-```bash
-claude plugin marketplace add ravinaro
-claude plugin install hailyo@ravinaro
-```
-
-(Use the repository location or path you host `ravinaro` from in place of `ravinaro` when adding it.) The first time Claude uses the connector, a browser window opens so you can sign in to Hailyo with OAuth. No API key or password is stored in this plugin.
-
 ## What this plugin contains
 
-- A remote MCP server connection to `https://app.hailyo.com/api/mcp` (Streamable HTTP, OAuth 2.1 with dynamic client registration).
-- One skill, `find-leads-and-send-outreach`, that teaches Claude the correct order of steps for Hailyo.
+- A connection to the hosted Hailyo server. You sign in to Hailyo in your browser the first time Claude uses it, and choose what Claude may do.
+- One skill, find-leads-and-send-outreach, that teaches Claude the correct order of steps for Hailyo.
 
 ## Example prompts
 
@@ -55,10 +44,18 @@ claude plugin install hailyo@ravinaro
 - See people engaging with competitors' ads and social posts
 - Build targeting packs and Meta custom audiences
 
+## Where contacts come from, and their rights
+
+- **Sources.** Business contacts come from the public web (a company's own site, public listings and profiles), licensed public-review data, public comments and posts through the platforms' own APIs or public data providers, and contact-data providers. A lead's card shows the source links it has.
+- **Lawful basis.** Your business decides who to contact and on what lawful basis, and Hailyo processes the data for you. You accept the sending rules before anything is sent. For EU and UK contacts you record your legitimate interest in your own words.
+- **Opt-out.** Every cold email says how to opt out, by a reply saying no or an unsubscribe link. An opt-out stops all further emails from your business to that person, and someone who unsubscribed cannot be taken off the block list.
+- **Removal.** Anyone can have their data erased and every Hailyo sender blocked on the Remove my data page: https://www.hailyo.com/remove-my-data/
+- **Ads & social.** Hailyo reads only what people did in public around the profiles and topics you chose: reviews, comments, reactions and follows. It does not notify those people. It reads no private account and no device or live location. What it finds is deleted on a fixed schedule, described in the privacy policy. It is not for following private individuals.
+
 ## Permissions and data
 
-- The plugin only connects to `https://app.hailyo.com/api/mcp`. It runs no local code, hooks or scripts and reads no files or environment variables on your machine.
-- Claude calls Hailyo tools on your behalf with the account you sign in with. Anything that spends credits, sends messages, publishes content or deletes data asks for your confirmation first.
+- The plugin connects only to the Hailyo server. It contains no local code and reads no files on your computer.
+- Claude uses Hailyo with the account you sign in with, and with the permissions you gave it.
 - Privacy policy: https://www.hailyo.com/privacy/
 - Terms of service: https://www.hailyo.com/terms/
 

@@ -1,6 +1,6 @@
 {
   "name": "ravinaro",
-  "description": "BlogTend, ProveRank, Hailyo and Ravinaro WhatsApp Agent connectors for Claude Code.",
+  "description": "BlogTend, ProveRank, Hailyo and Ravinaro WhatsApp Agent for Claude.",
   "owner": {
     "name": "Ravinaro"
   },
@@ -20,13 +20,13 @@
     {
       "name": "hailyo",
       "source": "./plugins/hailyo",
-      "description": "B2B lead generation and cold email from your own mailboxes: find leads that fit your offer, write personalized sequences, review replies, and see who engages with your competitors.",
+      "description": "B2B lead generation and cold email from your own mailboxes: find leads that fit your offer from public and licensed sources, write sequences with an opt-out in every email, review replies, and see who publicly engages with your competitors.",
       "category": "Sales"
     },
     {
       "name": "ravinaro-whatsapp-agent",
       "source": "./plugins/ravinaro-whatsapp-agent",
-      "description": "Set up and run an AI customer service agent on WhatsApp Business by chat: answers customers from your own facts, takes bookings and orders, and hands off to a person when needed.",
+      "description": "Set up and run an AI customer service agent on WhatsApp Business by chat: it answers customers from facts you approve, takes bookings and orders, and hands off to a person when needed.",
       "category": "Customer Support"
     }
   ]

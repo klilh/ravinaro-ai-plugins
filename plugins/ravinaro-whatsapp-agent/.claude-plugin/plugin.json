@@ -1,8 +1,8 @@
 {
   "name": "ravinaro-whatsapp-agent",
   "displayName": "Ravinaro WhatsApp Agent",
-  "version": "1.0.0",
-  "description": "Set up and run an AI customer service agent on WhatsApp Business by chat: answers customers from your own facts, takes bookings and orders, and hands off to a person when needed.",
+  "version": "1.0.1",
+  "description": "Set up and run an AI customer service agent on WhatsApp Business by chat: it answers customers from facts you approve, takes bookings and orders, and hands off to a person when needed.",
   "author": {
     "name": "Ravinaro",
     "email": "info@ravinaro.com",

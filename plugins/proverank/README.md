@@ -16,23 +16,12 @@ What you can do from chat:
 - Pull Google Search Console clicks, impressions and queries
 - Create a shareable report for a client or your team
 
-Anything that uses plan allowance (audits, AI checks, keyword research, briefs) is quoted first and only runs after you confirm. Connecting Search Console, billing and API keys stay in the ProveRank dashboard.
-
-## Install
-
-Add the marketplace once, then install the plugin:
-
-```bash
-claude plugin marketplace add ravinaro
-claude plugin install proverank@ravinaro
-```
-
-(Use the repository location or path you host `ravinaro` from in place of `ravinaro` when adding it.) The first time Claude uses the connector, a browser window opens so you can sign in to ProveRank with OAuth. No API key or password is stored in this plugin.
+Audits, AI checks, keyword research and briefs use your monthly allowance; the assistant says so and asks first. You connect Search Console in the ProveRank dashboard. AI visibility checks and AI drafts send project data, such as your tracked prompts, brand and website details, to the third-party AI providers named in the privacy policy.
 
 ## What this plugin contains
 
-- A remote MCP server connection to `https://www.proverank.com/api/mcp` (Streamable HTTP, OAuth 2.1 with dynamic client registration).
-- One skill, `seo-audit-and-ai-visibility`, that teaches Claude the correct order of steps for ProveRank.
+- A connection to the hosted ProveRank server. You sign in to ProveRank in your browser the first time Claude uses it, and choose what Claude may do.
+- One skill, seo-audit-and-ai-visibility, that teaches Claude the correct order of steps for ProveRank.
 
 ## Example prompts
 
@@ -54,8 +43,9 @@ claude plugin install proverank@ravinaro
 
 ## Permissions and data
 
-- The plugin only connects to `https://www.proverank.com/api/mcp`. It runs no local code, hooks or scripts and reads no files or environment variables on your machine.
-- Claude calls ProveRank tools on your behalf with the account you sign in with. Anything that spends credits, sends messages, publishes content or deletes data asks for your confirmation first.
+- The plugin connects only to the ProveRank server. It contains no local code and reads no files on your computer.
+- Claude uses ProveRank with the account you sign in with, and with the permissions you gave it.
+- AI visibility checks and AI drafts send project data (for example your tracked prompts, brand name and website details) to third-party AI providers. The privacy policy names them.
 - Privacy policy: https://www.proverank.com/privacy
 - Terms of service: https://www.proverank.com/terms
 

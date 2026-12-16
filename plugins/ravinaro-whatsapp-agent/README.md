@@ -2,13 +2,13 @@
 
 Set up and run an AI customer service agent on WhatsApp Business by chat: answers customers from your own facts, takes bookings and orders, and hands off to a person when needed.
 
-Ravinaro WhatsApp Agent is an AI customer service agent for WhatsApp Business. Set it up entirely by chat: point it at your website or paste your prices, hours and policies, and it builds a knowledge base the agent answers from. It never makes up prices or promises; it only uses facts you approved.
+Ravinaro WhatsApp Agent is an AI customer service agent for WhatsApp Business. Set it up entirely by chat: point it at your website or paste your prices, hours and policies, and it builds a knowledge base the agent answers from. It is told to answer from facts you approved and to hand over to a person when it does not know.
 
 You decide who answers what. For each topic the AI can reply on its own, write a draft for you to approve, or hand the chat to a person. Add fixed flows for bookings, quotes or intake forms, then test the agent with real customer questions and fix what it got wrong before it goes live.
 
 Day to day, use it as your WhatsApp inbox assistant: see chats that need you, draft replies, update bookings and orders, add contacts, and plan WhatsApp marketing campaigns with test sends first.
 
-Safety built in: going live, sending messages or campaigns, publishing flows, spending money or deleting anything only happens after your clear yes in the chat. WhatsApp's 24-hour messaging window and opt-outs (STOP) are respected automatically.
+Going live, sending a message or campaign from the chat, publishing a flow and deleting need your clear yes first. Once you switch the agent on, it answers customers by itself on the topics you allowed. A customer who sends STOP gets no more messages.
 
 What you can do from chat:
 - Train the agent from your website, documents or typed facts
@@ -20,23 +20,12 @@ What you can do from chat:
 - Prepare campaigns and send test messages
 - Check usage and performance
 
-Connecting the WhatsApp number, calendars, online stores and billing stays in the Ravinaro dashboard, which the assistant links you to.
-
-## Install
-
-Add the marketplace once, then install the plugin:
-
-```bash
-claude plugin marketplace add ravinaro
-claude plugin install ravinaro-whatsapp-agent@ravinaro
-```
-
-(Use the repository location or path you host `ravinaro` from in place of `ravinaro` when adding it.) The first time Claude uses the connector, a browser window opens so you can sign in to Ravinaro WhatsApp Agent with OAuth. No API key or password is stored in this plugin.
+You connect your WhatsApp number, calendar and online store in the Ravinaro dashboard; the assistant gives you the link.
 
 ## What this plugin contains
 
-- A remote MCP server connection to `https://www.ravinaro.com/api/mcp` (Streamable HTTP, OAuth 2.1 with dynamic client registration).
-- One skill, `set-up-whatsapp-agent`, that teaches Claude the correct order of steps for Ravinaro WhatsApp Agent.
+- A connection to the hosted Ravinaro WhatsApp Agent server. You sign in to Ravinaro WhatsApp Agent in your browser the first time Claude uses it, and choose what Claude may do.
+- One skill, set-up-whatsapp-agent, that teaches Claude the correct order of steps for Ravinaro WhatsApp Agent.
 
 ## Example prompts
 
@@ -58,8 +47,9 @@ claude plugin install ravinaro-whatsapp-agent@ravinaro
 
 ## Permissions and data
 
-- The plugin only connects to `https://www.ravinaro.com/api/mcp`. It runs no local code, hooks or scripts and reads no files or environment variables on your machine.
-- Claude calls Ravinaro WhatsApp Agent tools on your behalf with the account you sign in with. Anything that spends credits, sends messages, publishes content or deletes data asks for your confirmation first.
+- The plugin connects only to the Ravinaro WhatsApp Agent server. It contains no local code and reads no files on your computer.
+- Claude uses Ravinaro WhatsApp Agent with the account you sign in with, and with the permissions you gave it.
+- Customer messages and the facts you add are processed to write replies, using AI providers, as the privacy policy describes. WhatsApp messages travel through Meta's WhatsApp Business Platform.
 - Privacy policy: https://www.ravinaro.com/privacy
 - Terms of service: https://www.ravinaro.com/terms
 
